@@ -1,0 +1,12 @@
+# Формат: NODE id lat lon назва
+# Формат: EDGE from to km speedLimit urbanRatio busFare marshrutkaFare roadName
+NODE 0 49.3500 23.5056 Дрогобич
+NODE 1 49.8397 24.0297 Львів
+NODE 2 50.0833 25.1478 Броди
+NODE 3 50.7472 25.3254 Луцьк
+NODE 4 50.6199 26.2516 Рівне
+EDGE 0 1 85 90 0.45 155 170 Т1416
+EDGE 1 2 100 110 0.12 215 240 М06
+EDGE 2 4 102 110 0.12 230 260 М06
+EDGE 1 3 150 90 0.25 270 295 Н17
+EDGE 3 4 72 90 0.20 145 160 Н22

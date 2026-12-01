@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="DrohobychRivneRouter/DrohobychRivneRouter.vcxproj" Id="4a204c5e-b0af-4155-907c-76108e84ff44" />
+</Solution>
